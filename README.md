@@ -1,70 +1,74 @@
-# 🎓 Student Marks & Grade Calculator
 
-A simple Python program that takes a student's name and marks in three subjects, calculates the **total marks** and **average**, and assigns a **grade** based on the average.
 
-## 🚀 Features
+## 📌 About the Project
 
-* Takes student's name as input
-* Accepts marks for:
+This is my **first Python project**.
 
-  * Maths
-  * Science
-  * Python
-* Calculates total marks
-* Calculates average marks
-* Displays the student's grade
+The **Student Marks & Grade Calculator** takes a student's name and marks in three subjects:
 
-## 🛠️ Technologies Used
+* 🧮 Maths
+* 🔬 Science
+* 🐍 Python
 
-* **Python 3**
+It then calculates the **total marks**, **average marks**, and displays the student's **grade**.
 
-## 📌 Grade System
+---
 
-| Average     | Grade |
-| ----------- | ----- |
-| 90 or above | A     |
-| 75 – 89     | B     |
-| 50 – 74     | C     |
-| Below 50    | Fail  |
+## 🎯 Project Objective
 
-## 💻 How to Run
+The main purpose of this project is to learn and practice basic Python concepts such as:
 
-1. Install Python 3.
-2. Download or clone this repository.
-3. Open the project folder in VS Code or your terminal.
-4. Run:
+* Taking input from the user
+* Using variables
+* Performing calculations
+* Using `if`, `elif`, and `else`
+* Displaying output using `print()`
+* Converting input into integers
 
-```bash
-python student_marks.py
-```
+### 1. Enter Student Name
 
-## 🧑‍💻 Example Output
+The program asks for the student's name.
+
+### 2. Enter Marks
+
+### 3. Calculate Total
+
+The program adds all three marks.
+
+
+### 4. Calculate Average
+
+The program calculates the average of the three subjects.
+
+**Formula:**
 
 ```text
-Enter your name: Monish
-Enter Maths marks: 85
-Enter Science marks: 78
-Enter Python marks: 92
-
-Student: Monish
-Total Marks: 255
-Average: 85.0
-Grade: B
+Average = Total / 3
 ```
 
-## 📚 What I Learned
+### 5. Calculate Grade
 
-This project helped me understand:
+The grade is decided based on the average:
 
-* `input()`
-* Variables
-* Integer conversion using `int()`
-* Arithmetic operations
-* `if`, `elif`, and `else`
-* Basic Python programming logic
+## ▶️ How to Run the Project
 
-## 👨‍💻 Author
+### Step 1: In
+student_marks.py
 
-**Monish Kumar**
 
-⭐ If you found this project useful, consider giving the repository a star!
+---
+
+## 🚀 Future Improvements
+
+In the future, I can improve this project by adding:
+
+* More subjects
+* Percentage calculation
+* Multiple students
+* Pass/Fail status for each subject
+* A graphical user interface (GUI)
+* Student report generation
+* Better input validatio
+
+
+
